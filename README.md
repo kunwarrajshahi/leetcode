@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kunwarrajshahi/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kunwarrajshahi/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1480-running-sum-of-1d-array](https://github.com/kunwarrajshahi/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2653-sliding-subarray-beauty](https://github.com/kunwarrajshahi/leetcode/tree/master/2653-sliding-subarray-beauty) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/kunwarrajshahi/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Hash Table
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/kunwarrajshahi/leetcode/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/kunwarrajshahi/leetcode/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kunwarrajshahi/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/kunwarrajshahi/leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
